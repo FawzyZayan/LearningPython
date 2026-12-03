@@ -15,11 +15,11 @@ class User:
     self.status = status
     
   def display(self):
-      print(f"First Name: {self.first}")
-      print(f"Last Name: {self.last}")
-      print(f"Email: {self.email}")
-      print(f"Password: {self.password}")
-      print(f"Status: {self.status}")
+        print(f"First Name: {self.first}")
+        print(f"Last Name: {self.last}")
+        print(f"Email: {self.email}")
+        print(f"Password: {self.password}")
+        print(f"Status: {self.status}")
       
 
       
