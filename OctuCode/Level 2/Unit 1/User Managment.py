@@ -59,8 +59,8 @@ while True:
     if not users:
       print("No users found.")
     else:
-      for u in users:         # <-- Loops through EVERY user in your list
-        u.display()           # <-- Prints each one
+      for u in users:
+        u.display() 
         print("________________")
   
   elif choice == "3":
