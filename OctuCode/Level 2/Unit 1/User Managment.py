@@ -18,7 +18,6 @@ class User:
         print(f"First Name: {self.first}")
         print(f"Last Name: {self.last}")
         print(f"Email: {self.email}")
-        print(f"Password: {self.password}")
         print(f"Status: {self.status}")
       
 
@@ -47,8 +46,7 @@ while True:
   choice = input("Enter your choice: ")
   
   if choice == "1":
-    new_user = user()
-    users.append(new_user)
+    users.append(user())
     continue
   
   elif choice == "2":
