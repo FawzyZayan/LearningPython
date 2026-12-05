@@ -22,8 +22,8 @@ def recipe():
 
 print("Welcome to Recipe Collection\n")
 
-recipe1 = recipe()
+my_recipe = recipe()
 print("Recipe added successfully\n")
 
 print("Displaying Recipe...")
-recipe1.display()
+my_recipe.display()
