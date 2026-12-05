@@ -9,7 +9,7 @@ class Recipe:
     print(f"Name: {self.name}")
     print(f"Ingredients: {self.ingredients}")
     print(f"Instructions: {self.instructions}")
-    print(f"Time: {self.time}")
+    print(f"Cooking Time: {self.time}")
     
     
 def recipe():
