@@ -5,7 +5,7 @@ sam = Turtle()
 window = Screen()
 
 
-colors = ["red", "black", "grey", "blue", "gold", "green"]
+colors = ["red", "black", "grey", "blue", "gold", "green", "orange", "purple"]
 fonts = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 turtle_shapes = ["turtle", "triangle", "classic", "circle", "arrow"]
 
