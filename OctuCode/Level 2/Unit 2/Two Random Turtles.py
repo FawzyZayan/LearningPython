@@ -2,7 +2,7 @@ from turtle import Turtle, Screen
 import random
 
 window = Screen()
-window.setup(width=1000, height=750)
+window.setup(width=1000, height=650)
 window.bgcolor("black")
 
 sam = Turtle()
