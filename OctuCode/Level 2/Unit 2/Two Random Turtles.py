@@ -3,6 +3,7 @@ import random
 
 window = Screen()
 window.setup(width=1000, height=650)
+window.screensize(1000, 650)
 window.bgcolor("black")
 
 sam = Turtle()
@@ -17,6 +18,8 @@ tom.shape("square")
 tom.color("orange")
 tom.pensize(5)
 tom.speed("fast")
+
+
 
 
 
